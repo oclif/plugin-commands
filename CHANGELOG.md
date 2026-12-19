@@ -1,3 +1,9 @@
+## [5.0.18](https://github.com/oclif/plugin-commands/compare/5.0.17...5.0.18) (2026-12-19)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.17 to 5.1.18 ([#1219](https://github.com/oclif/plugin-commands/issues/1219)) ([f5778cf](https://github.com/oclif/plugin-commands/commit/f5778cfe5c3f0e2f4e8b7f32f7fb3ea08fa8e4e0))
+
 ## [5.0.17](https://github.com/oclif/plugin-commands/compare/5.0.16...5.0.17) (2026-12-19)
 
 ### Bug Fixes
