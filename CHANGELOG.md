@@ -1,3 +1,9 @@
+## [5.0.17](https://github.com/oclif/plugin-commands/compare/5.0.16...5.0.17) (2026-12-19)
+
+### Bug Fixes
+
+- **deps:** bump semver from 5.7.2 to 5.7.3 ([#1221](https://github.com/oclif/plugin-commands/issues/1221)) ([0de3a95](https://github.com/oclif/plugin-commands/commit/0de3a95b532f018ffdb8c844e7c60bec8d47045c))
+
 ## [5.0.16](https://github.com/oclif/plugin-commands/compare/5.0.15...5.0.16) (2026-12-12)
 
 ### Bug Fixes
