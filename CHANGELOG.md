@@ -1,3 +1,9 @@
+## [5.0.19](https://github.com/oclif/plugin-commands/compare/5.0.18...5.0.19) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#1222](https://github.com/oclif/plugin-commands/issues/1222)) ([2cf417a](https://github.com/oclif/plugin-commands/commit/2cf417a7164e3b5e6e0373a3156ae530757217da))
+
 ## [5.0.18](https://github.com/oclif/plugin-commands/compare/5.0.17...5.0.18) (2026-12-19)
 
 ### Bug Fixes
