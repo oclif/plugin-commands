@@ -1,3 +1,9 @@
+## [5.0.22](https://github.com/oclif/plugin-commands/compare/5.0.21...5.0.22) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([#1227](https://github.com/oclif/plugin-commands/issues/1227)) ([5d73177](https://github.com/oclif/plugin-commands/commit/5d7317738f588b775afcf325d2906c329bb30f1b))
+
 ## [5.0.21](https://github.com/oclif/plugin-commands/compare/5.0.20...5.0.21) (2027-01-01)
 
 ### Bug Fixes
